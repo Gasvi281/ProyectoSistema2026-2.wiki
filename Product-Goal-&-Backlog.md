@@ -51,7 +51,7 @@ We use a **Fibonacci scale** (1, 2, 3, 5, 8, 13, 21...) because it better reflec
 | L | 8 | Stories with external integration + multiple states (e.g., scheduling, Kanban) |
 | XL | 13+ | Stories with data/ML components or scope not yet refined (candidates to split in the next refinement) |
 
-## 📋 Product Backlog by Epic
+## Product Backlog by Epic
 
 ### E1 — Frictionless Contact & Scheduling
 
