@@ -1,6 +1,3 @@
-
-# Product Goal & Backlog — Real Estate Marketplace (Proptech)
-
 ## Product Goal
 
 > **Reduce the loss of potential clients due to slow responses and lack of structured follow-up, giving real estate agencies real-time visibility into the interest-to-close funnel and actionable data on buyer behavior, while giving end users a frictionless contact-and-scheduling experience.**
