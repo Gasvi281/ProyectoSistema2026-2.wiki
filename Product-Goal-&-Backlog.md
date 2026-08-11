@@ -1,7 +1,7 @@
 
 # Product Goal & Backlog — Real Estate Marketplace (Proptech)
 
-## 🎯 Product Goal
+## Product Goal
 
 > **Reduce the loss of potential clients due to slow responses and lack of structured follow-up, giving real estate agencies real-time visibility into the interest-to-close funnel and actionable data on buyer behavior, while giving end users a frictionless contact-and-scheduling experience.**
 >
@@ -20,7 +20,7 @@ This Product Goal connects the three pillars: **without smooth communication the
 
 ---
 
-## 🧩 Epics
+## Epics
 
 | # | Epic | Pillar | Description |
 |---|---|---|---|
@@ -32,7 +32,7 @@ This Product Goal connects the three pillars: **without smooth communication the
 
 ---
 
-## 🔢 Estimation Methodology (Story Points)
+## Estimation Methodology (Story Points)
 
 We use a **Fibonacci scale** (1, 2, 3, 5, 8, 13, 21...) because it better reflects real uncertainty: the difference between a 3-point story and a 5-point story is easier to judge with relative criteria than with exact hours. Each story was estimated considering three factors, not just "how much code it takes":
 
@@ -213,7 +213,7 @@ As a **client**, I want **my searches and filters used to be tracked transparent
 
 ---
 
-## 👥 Roles Considered
+## Roles Considered
 
 | Role | User type | Main needs |
 |---|---|---|
@@ -223,7 +223,7 @@ As a **client**, I want **my searches and filters used to be tracked transparent
 
 ---
 
-## 🚀 Suggested MVP (First Increment / Sprint 0-1)
+## Suggested MVP (First Increment / Sprint 0-1)
 
 Selection criteria: **stories that most quickly reduce client loss due to lack of response/follow-up**, with the lowest possible technical complexity, prioritizing the *contact → scheduling → basic follow-up* cycle, which is where the most value is currently being lost (per the research).
 
