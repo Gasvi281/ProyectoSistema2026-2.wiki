@@ -53,6 +53,7 @@ We use a **Fibonacci scale** (1, 2, 3, 5, 8, 13, 21...) because it better reflec
 ### E1 — Frictionless Contact & Scheduling
 
 **HU-01 — Direct contact from the property listing**
+
 As a **client**, I want to **contact the agency from the property listing with a single button (WhatsApp, in-app chat, or call)**, so that **I don't have to look for contact details outside the app**.
 - AC1: The contact button is visible without scrolling on the property listing.
 - AC2: Clicking it automatically registers a lead in the agency's system with the property, date/time, and channel used.
@@ -60,6 +61,7 @@ As a **client**, I want to **contact the agency from the property listing with a
 - Priority: **High (Must)** · Size: **M** · **Story Points: 5**
 
 **HU-02 — In-app visit scheduling**
+
 As a **client**, I want to **see the agent's available time slots and schedule a visit directly in the app**, so that **I don't depend on manual confirmation over WhatsApp**.
 - AC1: The system shows only genuinely available time slots (based on the agent's calendar).
 - AC2: On confirmation, an appointment is created with "pending confirmation" status and the agent is notified.
@@ -67,6 +69,7 @@ As a **client**, I want to **see the agent's available time slots and schedule a
 - Priority: **High (Must)** · Size: **L** · **Story Points: 8**
 
 **HU-03 — Immediate notification to the agent**
+
 As an **agent**, I want to **receive an immediate push/email notification when a client contacts me or schedules a visit**, so that **I can respond within the critical interest window**.
 - AC1: The notification arrives within 1 minute of the client's action.
 - AC2: The notification includes the client's name, the property of interest, and the action taken (contact/scheduling).
@@ -74,6 +77,7 @@ As an **agent**, I want to **receive an immediate push/email notification when a
 - Priority: **High (Must)** · Size: **S** · **Story Points: 3**
 
 **HU-04 — Automatic visit reminder**
+
 As a **client**, I want to **receive an automatic reminder for my scheduled visit**, so that **I don't forget it and arrive prepared**.
 - AC1: A reminder is sent 24h and 2h before the visit (push + email/SMS).
 - AC2: The reminder includes the address, a map, and the agent's contact details.
@@ -81,6 +85,7 @@ As a **client**, I want to **receive an automatic reminder for my scheduled visi
 - Priority: **Medium (Should)** · Size: **S** · **Story Points: 3**
 
 **HU-05 — Agent availability configuration**
+
 As an **agent**, I want to **define my available hours and block off unavailable days/times**, so that **I avoid double bookings**.
 - AC1: The agent configures recurring slots (e.g., Mon-Fri 9am-6pm) and one-off exceptions.
 - AC2: The system automatically blocks off already-booked time slots.
@@ -92,6 +97,7 @@ As an **agent**, I want to **define my available hours and block off unavailable
 ### E2 — Lead Inbox & Management (Lightweight CRM)
 
 **HU-06 — Lead Kanban board**
+
 As an **agent**, I want to **see all my leads on a Kanban-style board with funnel stages (Interested → Visit Scheduled → Visited → Negotiation → Closed/Lost)**, so that **I have clear visibility of where each client stands**.
 - AC1: Each lead is shown as a card with name, property of interest, and last interaction.
 - AC2: The agent can move leads between stages manually (drag & drop), or the system does it automatically at key steps (e.g., when a visit is scheduled).
@@ -99,6 +105,7 @@ As an **agent**, I want to **see all my leads on a Kanban-style board with funne
 - Priority: **High (Must)** · Size: **L** · **Story Points: 8**
 
 **HU-07 — Lead interaction history**
+
 As an **agent**, I want to **see the full interaction history with a lead (messages, visits, notes)**, so that **I can pick up the conversation with context without relying on memory**.
 - AC1: The lead's profile shows a chronological timeline of all interactions.
 - AC2: The agent can add manual notes at any time.
@@ -106,6 +113,7 @@ As an **agent**, I want to **see the full interaction history with a lead (messa
 - Priority: **High (Must)** · Size: **M** · **Story Points: 5**
 
 **HU-08 — Reassigning leads between agents**
+
 As an **agent**, I want to **assign a lead to another agent on my team**, so that **I can distribute workload when managing multiple properties**.
 - AC1: Only agents with "team administrator" permissions can reassign.
 - AC2: The newly assigned agent receives an immediate notification with the lead's context.
@@ -113,6 +121,7 @@ As an **agent**, I want to **assign a lead to another agent on my team**, so tha
 - Priority: **Low (Could)** · Size: **M** · **Story Points: 5**
 
 **HU-09 — Marking a lead as lost with a reason**
+
 As an **agent**, I want to **mark a lead as "lost" indicating the reason (price, location, bought elsewhere, no response)**, so that **I can understand client-loss patterns**.
 - AC1: The reason is selected from a predefined list + an optional free-text field.
 - AC2: The lost lead automatically moves out of the active board but remains viewable in history.
@@ -124,6 +133,7 @@ As an **agent**, I want to **mark a lead as "lost" indicating the reason (price,
 ### E3 — Follow-up Automation
 
 **HU-10 — Alert for unanswered leads**
+
 As an **agent**, I want to **receive an alert when a lead has gone unanswered for more than X hours**, so that **I avoid losing the client due to delay**.
 - AC1: The hour threshold is configurable by the agent/administrator (default 24h).
 - AC2: The alert is shown on the dashboard and optionally via push notification.
@@ -131,6 +141,7 @@ As an **agent**, I want to **receive an alert when a lead has gone unanswered fo
 - Priority: **High (Must)** · Size: **M** · **Story Points: 5**
 
 **HU-11 — Manual follow-up reminder**
+
 As an **agent**, I want to **schedule manual follow-up reminders for a specific lead ("follow up in 3 days")**, so that **I don't have to rely on memory for leads in negotiation**.
 - AC1: The agent sets a date/time and an optional note when creating the reminder.
 - AC2: The system notifies the agent at the scheduled time.
@@ -138,6 +149,7 @@ As an **agent**, I want to **schedule manual follow-up reminders for a specific 
 - Priority: **Medium (Should)** · Size: **S** · **Story Points: 3**
 
 **HU-12 — Message templates by funnel stage**
+
 As an **agent**, I want to **use predefined message templates for the different funnel stages (welcome, visit confirmation, post-visit, re-engagement)**, so that **I can respond quickly without typing everything manually**.
 - AC1: At least 4 base templates exist and are editable by the agent.
 - AC2: Templates support dynamic variables (client name, property, visit date).
@@ -145,6 +157,7 @@ As an **agent**, I want to **use predefined message templates for the different 
 - Priority: **Medium (Should)** · Size: **M** · **Story Points: 5**
 
 **HU-13 — At-risk leads report by agent**
+
 As an **agency administrator**, I want to **see a report of at-risk leads (no follow-up) by agent**, so that **I can coach the team or redistribute workload**.
 - AC1: The report groups at-risk leads by responsible agent.
 - AC2: It can be filtered by date range and property.
@@ -156,6 +169,7 @@ As an **agency administrator**, I want to **see a report of at-risk leads (no fo
 ### E4 — Post-Visit Feedback Capture
 
 **HU-14 — Agent post-visit survey**
+
 As an **agent**, I want to **log a short post-visit survey (interest level, objections, likelihood of closing)**, so that **I document each visit in a structured way instead of just remembering it**.
 - AC1: The form automatically appears as a pending task after the scheduled visit's date/time.
 - AC2: It includes closed fields (1-5 interest scale, objection reason from a predefined list) and one open field.
