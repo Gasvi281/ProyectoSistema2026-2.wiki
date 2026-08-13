@@ -177,6 +177,7 @@ As an **agent**, I want to **log a short post-visit survey (interest level, obje
 - Priority: **High (Must)** · Size: **M** · **Story Points: 5**
 
 **HU-15 — Brief client feedback post-visit**
+
 As a **client**, I want to **leave brief feedback after a visit (were you interested? what didn't you like?)**, so that **the agency better understands what I'm looking for without having to call me**.
 - AC1: A short survey (max 3 questions) is sent via push/email after the visit.
 - AC2: The client can respond in under 30 seconds (quick options, not a long form).
@@ -184,6 +185,7 @@ As a **client**, I want to **leave brief feedback after a visit (were you intere
 - Priority: **Medium (Should)** · Size: **S** · **Story Points: 3**
 
 **HU-16 — Real interest vs. views comparison**
+
 As an **agent**, I want to **see a comparison of real interest (visits + positive feedback) vs. just online views for a property**, so that **I know if a property "gets clicks but doesn't close"**.
 - AC1: Each property's profile shows views, contacts, scheduled visits, and % positive feedback.
 - AC2: Data is updated at least once a day.
@@ -195,6 +197,7 @@ As an **agent**, I want to **see a comparison of real interest (visits + positiv
 ### E5 — Demand & Behavior Analytics
 
 **HU-17 — Aggregated funnel dashboard**
+
 As an **agency administrator**, I want to **see a dashboard with the aggregated funnel (interested → visits → closings) for my whole portfolio**, so that **I can identify at which stage most clients are lost**.
 - AC1: The dashboard shows conversion rates between each funnel stage.
 - AC2: It can be filtered by date range, property, property type (sale/rental), and agent.
@@ -202,6 +205,7 @@ As an **agency administrator**, I want to **see a dashboard with the aggregated 
 - Priority: **High (Must)** · Size: **L** · **Story Points: 8**
 
 **HU-18 — Demand segmentation by attributes**
+
 As an **agency administrator**, I want to **see which property characteristics generate the most interest (area, price range, # of bedrooms)**, so that **I can adjust my portfolio and pricing strategy**.
 - AC1: The system segments interest (contacts + visits) by property attributes.
 - AC2: A ranking of areas/price ranges with the highest demand relative to inventory is shown.
@@ -209,6 +213,7 @@ As an **agency administrator**, I want to **see which property characteristics g
 - Priority: **Medium (Should)** · Size: **XL** · **Story Points: 13**
 
 **HU-19 — Automatic weekly email summary**
+
 As an **agency administrator**, I want to **receive an automatic weekly email summary with key KPIs (new leads, average response time, conversion, top properties)**, so that **I can monitor the business without checking the dashboard every day**.
 - AC1: The summary is sent every Monday with the previous week's data.
 - AC2: It includes a comparison against the previous week (↑/↓).
@@ -216,6 +221,7 @@ As an **agency administrator**, I want to **receive an automatic weekly email su
 - Priority: **Low (Could)** · Size: **M** · **Story Points: 5**
 
 **HU-20 — Search tracking with consent**
+
 As a **client**, I want **my searches and filters used to be tracked transparently (with consent)**, so that **I receive more relevant property recommendations**.
 - AC1: Explicit consent (opt-in) is requested before tracking search behavior.
 - AC2: The client's filters and searches feed a simple recommendation engine ("properties similar to what you viewed").
