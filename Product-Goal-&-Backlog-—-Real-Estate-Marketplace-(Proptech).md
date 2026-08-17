@@ -293,6 +293,29 @@ As a **client**, I want **my searches and filters used to be tracked transparent
 
 ---
 
+### E6 — Conversational Assistant
+
+> **Scope note:** the assistant is a *delivery channel*, not a separate product. Contact (HU-01), visit booking rules (HU-02) and agent notification (HU-03) keep their own stories; the assistant consumes the same backend. E6 covers only what those stories do not: the conversational interface itself.
+
+**HU-21 — Conversational property search**
+
+As a **client**, I want to **describe what I'm looking for in my own words and receive matching properties**, so that **I can explore the catalog without navigating filters or waiting for an agent to reply**.
+- **AC1:** A natural-language query (e.g. "2-bedroom apartments in Laureles under $400M") returns a list of matching properties from the catalog.
+- **AC2:** The client can ask follow-up questions about a property from the results and receives accurate details (price, area, rooms, features).
+- **AC3:** If no property matches, the assistant states this explicitly and does not invent results.
+- **AC4:** The conversation is stored and associated with the client, feeding follow-up (E2) and analytics (E5).
+- **Priority:** Medium (Should) | **Size:** L | **Story Points:** 8
+
+**HU-22 — Visit scheduling through the assistant**
+
+As a **client**, I want to **schedule a visit during the conversation with the assistant**, so that **I can go from interest to a booked appointment without switching channels**.
+- **AC1:** The assistant offers only genuinely available slots, taken from the same availability source as HU-02/HU-05.
+- **AC2:** On confirmation, the appointment is created with "pending confirmation" status and the agent is notified (reusing HU-03).
+- **AC3:** If the client's requested time is unavailable, the assistant proposes the nearest alternatives instead of failing.
+- **AC4:** The resulting appointment is visible in the agent's panel identically to one booked through the app.
+- **Priority:** Medium (Should) | **Size:** M | **Story Points:** 5
+- **Depends on:** HU-05 (availability configuration) and the HU-02 booking API.
+
 ## Story Points Summary
 
 ### By Epic
@@ -304,4 +327,5 @@ As a **client**, I want **my searches and filters used to be tracked transparent
 | E3 — Follow-up Automation | HU-10 to HU-13 | 18 |
 | E4 — Post-Visit Feedback | HU-14 to HU-16 | 16 |
 | E5 — Demand Analytics | HU-17 to HU-20 | 39 |
-| **Total backlog** | 20 stories | **117 pts** |
+| E6 — Conversational Assistant | HU 21 to HU 22 | 13 |
+| **Total backlog** | 22 stories | **130 pts** |
