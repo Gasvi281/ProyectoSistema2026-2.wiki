@@ -12,7 +12,7 @@
 
 A story or task is considered **Done** when all of the following are true:
 
-1. **Code is merged into `dev`** through a Pull Request reviewed by at least one teammate other than the author.
+1. **Code is merged into `main`** through a Pull Request reviewed by at least one teammate other than the author.
 2. **The project runs by following only the README** — no undocumented "tribal knowledge" steps.
 3. **No secrets are committed** — tokens, API keys, agent UUIDs used for local dev — verified before merge (`.gitignore` covers `.env` / `.env.local`).
 4. **The flow was tested manually end-to-end**, with evidence kept (screenshot or short recording) — not just "it worked on my machine."
