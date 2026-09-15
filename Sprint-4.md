@@ -8,21 +8,6 @@
 
 ---
 
-## Definition of Done
-
-A story or task is considered **Done** when all of the following are true:
-
-1. **Code is merged into `main`** through a Pull Request reviewed by at least one teammate other than the author.
-2. **The project runs by following only the README** — no undocumented "tribal knowledge" steps.
-3. **No secrets are committed** — tokens, API keys, agent UUIDs used for local dev — verified before merge (`.gitignore` covers `.env` / `.env.local`).
-4. **The flow was tested manually end-to-end**, with evidence kept (screenshot or short recording) — not just "it worked on my machine."
-5. **The story's Acceptance Criteria (AC) are explicitly marked** as met or pending — partial completion is declared as partial, never rounded up.
-6. **Cross-channel consistency is verified where it applies**: if a story can be triggered from both the web app and the Telegram assistant (e.g. booking a visit), both paths were tested and produce the same backend state (same appointment format, same lead, no duplicates) — this is AC4 of HU-22 and applies by extension to any shared flow.
-7. **Documentation (README/wiki) reflects the real state** of the functionality, including known limitations (e.g. "uses a fixed dev agent credential, not real per-agent login yet") instead of omitting them.
-8. **It was demoed live** to at least one other team member before being closed on the board.
-
----
-
 ## Scope — Three work streams
 
 This sprint splits into three parallel lines of work, each owned by one teammate, converging on the same backend (Homelitics API).
