@@ -2,9 +2,9 @@
 
 ## Sprint Goal
 
-> **Deliver a complete, reliable visit-scheduling flow for the client — both through the app and by conversing with the assistant — and begin capturing each lead's interaction history and visit outcomes, so the team has real traceability from first contact through completed visit.**
+> **Deliver a complete, reliable visit-scheduling flow for the client — both through the app and by talking with the assistant — and begin capturing each lead's interaction history and visit outcomes, so the team has real traceability from first contact through completed visit.**
 
-**Why this scope:** this sprint connects the three previously-separate pieces of the system — the real backend (Homelitics API), the conversational assistant (Telegram + LangChain), and a new web app — into one consistent flow. The emphasis on "reliable" and "both through the app and by conversing" is deliberate: a visit scheduled from either channel must land in the backend in the exact same shape (see AC4 of HU-22 below), which is the hardest — and most valuable — part of this sprint to get right.
+**Why this scope:** this sprint connects the three previously-separate pieces of the system — the real backend (Homelitics API), the conversational assistant (Telegram + LangChain), and a new web app — into one consistent flow. The emphasis on "reliable" and "both through the app and by talking" is deliberate: a visit scheduled from either channel must land in the backend in the exact same shape (see AC4 of HU-22 below), which is the hardest — and most valuable — part of this sprint to get right.
 
 ---
 
