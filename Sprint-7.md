@@ -14,6 +14,23 @@
 
 ---
 
+## All seven sprints
+
+| Sprint | Focus | Delivered | Story points |
+|---|---|---|---|
+| [Sprint 1](Sprint-1) | Problem and way of working | Product Goal, 5 success metrics, 20 stories with ACs, Definition of Done | — |
+| [Sprint 2](Sprint-2) | A backend that proves the metrics | Data model, synthetic data and API (HT-01 to HT-03); HU-01 contact from the listing; HU-21 conversational search | 13 |
+| [Sprint 3](Sprint-3) | The response-time loop | HU-03 agent notified within a minute; the booking stories were built here and closed in Sprint 4 | 3 |
+| [Sprint 4](Sprint-4) | Booking in the app and on Telegram | HU-02 booking, HU-04 reminders, HU-05 availability, HU-07 history, HU-14 agent survey | 26 |
+| Sprint 5 | Lead management and the funnel | HU-06 board, HU-08 reassignment, HU-09 lost reason, HU-15 client feedback, HU-17 funnel dashboard, HU-22 booking through the assistant | 32 |
+| [Sprint 6](Sprint-6) | **Design sprint** | One bot per agency, templates moved to the bots, the notifier, the API gap audit (HT-04 to HT-07, 16 points of technical stories) | 0 (16 HT) |
+| Sprint 7 | **Building that design** | HU-10 at-risk alert, HU-13 notifications report, HU-16 login, HU-18 insights assistant; inbox, invites, bot logins (HT-08 to HT-10, 13 HT points) | 31 |
+| **Total** | | 18 of 22 stories done, plus 10 technical stories | **105 of 131** |
+
+Story points are counted by the date each story closed on the board; technical-story (HT) points are not part of the 131. Sprint 6 decided where alerts and client messages live, and Sprint 7 built it, with the notifier becoming an in-app inbox.
+
+---
+
 ## The goal versus what we did
 
 | The goal said | What we actually did |
