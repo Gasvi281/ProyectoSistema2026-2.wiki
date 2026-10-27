@@ -11,7 +11,7 @@
 ## 1. The system
 
 ```mermaid
-flowchart LR
+flowchart TB
     client(["Client<br/>buyer or renter"])
     agent(["Agent / TEAM_ADMIN"])
 
