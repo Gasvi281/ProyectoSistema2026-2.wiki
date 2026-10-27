@@ -42,6 +42,7 @@ A story or task is considered **Done** when all of the following are true:
 | E3 | **Follow-up Automation** | Follow-up | Reminders, inactivity alerts, and templates so no lead goes unanswered. |
 | E4 | **Post-Visit Feedback Capture** | Follow-up + Analytics | Structured record of what happened at each visit (real interest, objections, reason for not closing). |
 | E5 | **Demand & Behavior Analytics** | Analytics | Dashboards with real interest vs. views, search patterns, and comparisons by property/area/price. |
+| E6 | **Conversational Assistant** | Communication | Conversational delivery channel (Telegram bot) for property search and visit booking; it consumes the same backend as the app instead of being a separate product. |
 
 ---
 
@@ -177,7 +178,7 @@ As an **agent**, I want to **mark a lead as "lost" indicating the reason (price,
 - **AC1:** The reason is selected from a predefined list + an optional free-text field.
 - **AC2:** The lost lead automatically moves out of the active board but remains viewable in history.
 - **AC3:** The reasons feed into the analytics module (E5).
-- **Priority:** Should-Have | **Size:** S | **Story Points:** 2
+- **Priority:** Should-Have | **Size:** S | **Story Points:** 3
 
 ---
 
@@ -223,7 +224,7 @@ As an **agency administrator**, I want to **see a report of at-risk leads (no fo
 - **AC1:** The report groups at-risk leads by responsible agent.
 - **AC2:** It can be filtered by date range and property.
 - **AC3:** The report is exportable (CSV/PDF).
-- **Priority:** Could-Have | **Size:** M | **Story Points:** 5
+- **Priority:** Could-Have | **Size:** L | **Story Points:** 8
 
 ---
 
@@ -275,14 +276,15 @@ As an **agency administrator**, I want to **see a dashboard with the aggregated 
 
 ---
 
-**HU-18 — Demand segmentation by attributes**
+**HU-18 — Insights assistant for the agency administrator**
 
-As an **agency administrator**, I want to **see which property characteristics generate the most interest (area, price range, # of bedrooms)**, so that **I can adjust my portfolio and pricing strategy**.
+As an **agency administrator**, I want to **ask questions in natural language about my agency's performance from the web panel**, so that **I can understand where we are losing clients and decide what to fix without interpreting dashboards on my own**.
 
-- **AC1:** The system segments interest (contacts + visits) by property attributes.
-- **AC2:** A ranking of areas/price ranges with the highest demand relative to inventory is shown.
-- **AC3:** Insights are updated at least weekly.
+- **AC1:** Only active team administrators can use the assistant; any other user is rejected before any AI processing takes place.
+- **AC2:** Answers are based only on the agency's real data (funnel, response times, follow-up, listing performance), and each answer shows which data source it came from. When a figure is not available, the assistant says so instead of estimating it.
+- **AC3:** The administrator can ask follow-up questions within the same conversation, and the assistant answers in Spanish. The assistant is read-only and never creates or modifies data.
 - **Priority:** Should-Have | **Size:** XL | **Story Points:** 13
+- **Note:** replaces the earlier "Demand segmentation by attributes" story (same number and estimate). Delivered as a separate read-only service consumed from the agency web panel; it reuses the existing analytics endpoints (HU-17) and the administrator's own login.
 
 ---
 
@@ -338,9 +340,9 @@ As a **client**, I want to **schedule a visit during the conversation with the a
 | Epic | Stories | Total points |
 |---|---|---|
 | E1 — Contact & Scheduling | HU-01 to HU-05 | 24 |
-| E2 — Lead Management | HU-06 to HU-09 | 20 |
-| E3 — Follow-up Automation | HU-10 to HU-13 | 18 |
+| E2 — Lead Management | HU-06 to HU-09 | 21 |
+| E3 — Follow-up Automation | HU-10 to HU-13 | 21 |
 | E4 — Post-Visit Feedback | HU-14 to HU-16 | 16 |
 | E5 — Demand Analytics | HU-17 to HU-20 | 39 |
-| E6 — Conversational Assistant | HU 21 to HU 22 | 13 |
-| **Total backlog** | 22 stories | **130 pts** |
+| E6 — Conversational Assistant | HU-21 to HU-22 | 13 |
+| **Total backlog** | 22 stories | **134 pts** |
