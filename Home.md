@@ -2,7 +2,7 @@
 
 ## Product Goal
 
-**Reduce the loss of potential clients due to slow responses and lack of structured follow-up, giving real estate agencies real-time visibility into the interest-to-close funnel and actionable data on buyer behavior, while giving end users a frictionless contact-and-scheduling experience.**
+**Every lead an agency receives is answered, followed up and measured in one place: clients contact and book visits on their own — in the app or through the assistant — agents work each lead through the funnel, and administrators see which properties and actions turn interest into closings.**
 
 **For whom:** independent real estate agencies/agents (admin users) and people searching for housing (end users).
 
