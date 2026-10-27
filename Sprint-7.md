@@ -79,7 +79,7 @@ HT points were estimated at this review.
 
 ## Definition of Done: what does not pass yet
 
-- **DoD 1, review by a teammate:** none of the 14 pull requests merged this sprint, across the three repos, has a review from someone other than its author.
+- **DoD 1, review by a teammate:** none of the 9 pull requests merged this sprint (4 in homelitics-crm, 5 in homelitics-front; the bot repo merged none) has a review from someone other than its author.
 - **HU-18 is marked Done but is not merged to `main`, and is not deployed.** We propose keeping it in QA until PR #53 merges and the panel is tested against the real service.
 - **HU-16:** the end-to-end test cases with real accounts are still open (QA on the board, as it should be).
 
