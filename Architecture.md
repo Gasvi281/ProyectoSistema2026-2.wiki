@@ -5,8 +5,8 @@
 | Repo | What runs there | Hosting |
 |---|---|---|
 | [homelitics-crm](https://github.com/Luisrrodriguezg/homelitics-crm) | Homelitics API (FastAPI) + the database schema and its pg_cron jobs | Render free tier (`homelitics-api.onrender.com`) + Supabase |
-| [homelitics-front](https://github.com/Gasvi281/homelitics-front) | Web app (Next.js): the agent and admin panel, plus the client's visit pages | AWS Amplify (config merged 26 Oct) |
-| [ProyectoSistema2026-2](https://github.com/Gasvi281/ProyectoSistema2026-2) | Telegram assistant (`apps/agent`) and insights assistant (`apps/insights`), LangGraph + Gemini | Telegram: local run with a cloudflared tunnel · Insights: not deployed yet |
+| [homelitics-front](https://github.com/Gasvi281/homelitics-front) | Web app (Next.js): the agent and admin panel, plus the client's visit pages | AWS Amplify (`main.d3eaoc2mghs21m.amplifyapp.com`) |
+| [ProyectoSistema2026-2](https://github.com/Gasvi281/ProyectoSistema2026-2) | Telegram assistant (`apps/agent`) and insights assistant (`apps/insights`), LangGraph + Gemini | Telegram: local run with a cloudflared tunnel · Insights: Render (`insights-agent.onrender.com`, manual deploys) |
 
 ## 1. The system
 

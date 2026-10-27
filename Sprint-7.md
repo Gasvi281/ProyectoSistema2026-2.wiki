@@ -8,6 +8,8 @@
 
 **Where the goal comes from:** it was proposed at the Sprint 6 review (13 October) as the Sprint 6 goal, this time to be delivered as working pieces. Planned scope: HU-10, HU-11, HU-13 and a new HT-08 (the notifier MVP), 21 points.
 
+**This was the last sprint of the project.** Across all seven sprints, 16 of 22 stories and 92 of 131 points are Done on the board: E1, E2 and E6 complete; E3 5/21; E4 8/13; E5 21/39.
+
 **Outcome:** the web app now has a screen for every E3 story, but only HU-10 closed. HU-11 and HU-13 wait on backend endpoints. Instead of an external notifier, the backend built an in-app inbox. The team also added and finished the insights assistant (HU-18, 13 points), and built agent login (HU-16), which is in QA. Points closed on the board: 18 (HU-10, HU-18), plus 13 in three backend technical stories.
 
 ---
@@ -38,7 +40,7 @@
 
 | # | Item | Issue | Points | Board | Where it stands |
 |---|---|---|---|---|---|
-| HU-18 | Insights assistant for the agency administrator | [#19](https://github.com/Gasvi281/ProyectoSistema2026-2/issues/19) | 13 | Done | A separate read-only service (`apps/insights`, LangGraph + Gemini) with 8 tools over the analytics endpoints. Only an active TEAM_ADMIN gets in, and the check runs before any AI call. Every answer lists its sources. The web panel's floating assistant is merged. **Not yet on `main`** (bot repo [PR #53](https://github.com/Gasvi281/ProyectoSistema2026-2/pull/53) is open), not deployed, and not tested from the panel against the real service. |
+| HU-18 | Insights assistant for the agency administrator | [#19](https://github.com/Gasvi281/ProyectoSistema2026-2/issues/19) | 13 | Done | A separate read-only service (`apps/insights`, LangGraph + Gemini) with 8 tools over the analytics endpoints. Only an active TEAM_ADMIN gets in, and the check runs before any AI call. Every answer lists its sources. The web panel's floating assistant is merged. **Deployed** on Render at `https://insights-agent.onrender.com` (manual deploys, CORS open to the Amplify site), but its code is **not yet on `main`** (bot repo [PR #53](https://github.com/Gasvi281/ProyectoSistema2026-2/pull/53) is open). |
 | HU-16 | Agent login to the panel | [#20](https://github.com/Gasvi281/ProyectoSistema2026-2/issues/20) | 5 | QA | Web app: `/entrar`, a cookie session, role-based UI and a mock mode (homelitics-front PR #6). Backend: invite-only sign-up (HT-09) and real Supabase logins for the demo agency. Test cases 1 to 11 of `docs/PRUEBAS_HU23.md` are still to run. |
 | HU-12 | Message templates by funnel stage | [#13](https://github.com/Gasvi281/ProyectoSistema2026-2/issues/13) | 5 | In progress | Templates by stage with variables, kept in this browser only. "Send" is copy plus "Ya lo envié". Real one-click sending belongs to the agency bots (D3, D7). `{client_name}` needs blocker 12. |
 | HT-09 | Invite-only sign-up and the actor on every event | [homelitics-crm#31](https://github.com/Luisrrodriguezg/homelitics-crm/issues/31) | 5 | Done | Migrations 012 and 013, PR #26. |
@@ -80,12 +82,14 @@ HT points were estimated at this review.
 ## Definition of Done: what does not pass yet
 
 - **DoD 1, review by a teammate:** none of the 9 pull requests merged this sprint (4 in homelitics-crm, 5 in homelitics-front; the bot repo merged none) has a review from someone other than its author.
-- **HU-18 is marked Done but is not merged to `main`, and is not deployed.** We propose keeping it in QA until PR #53 merges and the panel is tested against the real service.
+- **HU-18 is marked Done and deployed, but its code is not merged to `main`.** We propose keeping it in QA until PR #53 merges, so the deployed code is the reviewed code.
 - **HU-16:** the end-to-end test cases with real accounts are still open (QA on the board, as it should be).
 
 ---
 
-## Carry-over to Sprint 8
+## Future work
+
+This was the last sprint, so nothing carries over to a Sprint 8. This is what we would do next, in order.
 
 **Backend (homelitics-crm)**
 - `GET /tasks?status=&due_before=&agent_id=` and a `source` field on tasks: completes HU-11 AC2 (blockers 9 and 11).
@@ -96,14 +100,21 @@ HT points were estimated at this review.
 
 **Web app (homelitics-front)**
 - HU-16 test cases 1 to 11 with real accounts.
-- HU-18 against the real service, with `NEXT_PUBLIC_INSIGHTS_URL` set in Amplify.
+- HU-18: point the Amplify build at `https://insights-agent.onrender.com` and test the panel with a real TEAM_ADMIN.
 - A hydration error in the at-risk badge on `/tablero`.
 
 **Bot (ProyectoSistema2026-2)**
-- Merge PR #53 and deploy the insights service.
+- Merge PR #53, so the deployed insights service runs reviewed code from `main`.
+- Enforce the booking step order in code (today the model decides it).
 - Switch the Telegram bot to `ai-ramirez-plc`, then deactivate the shared `ai-agent`.
 
 **Setup steps:** turn off "Allow new users to sign up" in Supabase Auth.
+
+**Decisions still open:** D7 (may the bot write to a client first), an alert channel outside the app, and masking personal data in Langfuse with a privacy notice under Law 1581 of 2012.
+
+**Product next:** send the post-visit survey to the client (HU-15), a weekly email summary (HU-19), per-agency bot settings with a "Try it" preview, and the bot's response time next to the human one (D5).
+
+**Selling it as a platform:** one deployment already serves 6 agencies, isolated per query, with invite onboarding, enforced roles and one AI login per agency. Integrations that work today: the REST API with OpenAPI and scoped service accounts, Telegram, calendar import and `.ics` feed, the event outbox (11 event types with their actor), CSV/PDF export and Langfuse traces. Before selling: self-service agency sign-up (a manual step today), per-agency settings and an always-on host.
 
 **Backlog cleanup to agree:** issues #32 to #37 in the bot repo are open Spanish duplicates of the closed #42 to #47. Issue #17 (the old HU-16) is still open, although the story was replaced.
 
