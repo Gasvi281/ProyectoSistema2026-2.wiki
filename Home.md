@@ -252,14 +252,17 @@ As a **client**, I want to **leave brief feedback after a visit (were you intere
 
 ---
 
-**HU-16 — Real interest vs. views comparison**
+**HU-16 — Agent login to the panel**
 
-As an **agent**, I want to **see a comparison of real interest (visits + positive feedback) vs. just online views for a property**, so that **I know if a property "gets clicks but doesn't close"**.
+As an **agent or team administrator**, I want to **sign in to the panel with my email and password**, so that **I only see and manage my agency's leads, and the actions available to me match my role**.
 
-- **AC1:** Each property's profile shows views, contacts, scheduled visits, and % positive feedback.
-- **AC2:** Data is updated at least once a day.
-- **AC3:** Properties within the same portfolio can be compared.
-- **Priority:** Should-Have | **Size:** L | **Story Points:** 8
+- **AC1:** The agent signs in at /entrar with email and password. On success they land on the lead board (HU-06). On invalid credentials a generic error is shown, without revealing whether the email or the password was wrong.
+- **AC2:** Any panel route visited without a session redirects to /entrar. After signing in, the agent returns to the page they originally requested.
+- **AC3:** The session persists across page reloads and renews itself before it expires. If it can't be renewed, or the API answers 401, the agent is sent back to /entrar. A visible "Sign out" option ends the session on that device.
+- **AC4:** After signing in, the panel calls GET /me. If it answers 403 (valid account but no agent linked), the panel shows "Your account is not enabled for any agency" and signs the user out. The role returned (AGENT / TEAM_ADMIN) controls which admin-only actions are shown: reassignment in HU-08, and the views in HU-13 and HU-17.
+- **AC5:** While the API is waking up (it can take 30 to 60 seconds after idle time), the login screen shows a loading state instead of an error.
+- **Priority:** Must-Have | **Size:** M | **Story Points:** 5
+- **Note:** replaces the earlier "Real interest vs. views comparison" story (8 pts), which was dropped from the board.
 
 ---
 
@@ -342,7 +345,7 @@ As a **client**, I want to **schedule a visit during the conversation with the a
 | E1 — Contact & Scheduling | HU-01 to HU-05 | 24 |
 | E2 — Lead Management | HU-06 to HU-09 | 21 |
 | E3 — Follow-up Automation | HU-10 to HU-13 | 21 |
-| E4 — Post-Visit Feedback | HU-14 to HU-16 | 16 |
+| E4 — Post-Visit Feedback | HU-14 to HU-16 | 13 |
 | E5 — Demand Analytics | HU-17 to HU-20 | 39 |
 | E6 — Conversational Assistant | HU-21 to HU-22 | 13 |
-| **Total backlog** | 22 stories | **134 pts** |
+| **Total backlog** | 22 stories | **131 pts** |
