@@ -1,5 +1,18 @@
 # Proptech Marketplace – Product Wiki
 
+## Problem
+
+User research with independent real estate agencies (Design Thinking interviews) showed that **interested buyers are lost between first contact and closing**, because the whole process runs manually over WhatsApp and phone calls. Four pain points came up:
+
+| # | Pain point | What happens today |
+|---|---|---|
+| 1 | **Slow response and scheduling** | Contact and visit booking depend on an agent replying by hand. When the reply takes hours, the buyer moves on to another agency. |
+| 2 | **No structured lead follow-up** | Leads live in chats and in the agent's memory. Nobody knows which leads are waiting for an answer or where each one stands in the funnel. |
+| 3 | **No visibility into real interest** | Agencies can't tell which properties generate real interest (contacts, visits, positive feedback) and which only get views. |
+| 4 | **No data on buyer behavior** | Pricing and portfolio decisions are made by intuition, without data on what buyers search for, visit, or reject. |
+
+On the client side, the same manual process means waiting for a reply before being able to ask a question or book a visit.
+
 ## Product Goal
 
 **Every lead an agency receives is answered, followed up and measured in one place: clients contact and book visits on their own — in the app or through the assistant — agents work each lead through the funnel, and administrators see which properties and actions turn interest into closings.**
