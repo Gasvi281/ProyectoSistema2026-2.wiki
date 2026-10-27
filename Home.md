@@ -235,7 +235,7 @@ As an **agent**, I want to **use predefined message templates for the different 
 As an **agency administrator**, I want to **see a report of the notifications about the visits and assigned leads of the agents**, so that **I can see what the bot and the admins hand each agent**.
 
 - **AC1:** The report groups the notifications by responsible agent.
-- **AC2:** It can be filtered by date range and property.
+- **AC2:** It can be filtered by date range, agent and notification type.
 - **Priority:** Could-Have | **Size:** L | **Story Points:** 8
 - **Note:** redefined in Sprint 7, as on the board; it was "At-risk leads report by agent". Delivered as the admin monitor `/avisos` over the in-app inbox. The at-risk report by agent (`/riesgo`) was also built and stays in the app.
 
